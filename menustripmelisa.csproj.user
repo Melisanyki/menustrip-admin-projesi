@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormDizi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormHesap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMatematik.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormTarayici.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
